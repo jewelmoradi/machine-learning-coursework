@@ -7,6 +7,7 @@ This repository contains my homework assignments, Jupyter notebooks, practical e
 | Assignment | Description |
 |---|---|
 | HW1 | Cast Your Bet: predicting movie ratings from year and genre |
+| HW2 | The Counterfeit Coin Case |
 
 ## Tools & Technologies
 
