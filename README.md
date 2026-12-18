@@ -8,6 +8,8 @@ This repository contains my homework assignments, Jupyter notebooks, practical e
 |---|---|
 | HW1 | Cast Your Bet: predicting movie ratings from year and genre |
 | HW2 | The Counterfeit Coin Case |
+| HW3 | MLP |
+| HW3 | Implementing a CNN from scratch! |
 
 ## Tools & Technologies
 
